@@ -1,0 +1,49 @@
+* {
+box-sizing: border-box;
+}
+body {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+overflow: hidden;
+background: #222;
+}
+
+.board {
+width: 640px;
+height: 640px;
+display: flex;
+flex-wrap: wrap;
+background-color: bisque;
+}
+
+.tile {
+width: 40px;
+height: 40px;
+background-color: #8c8e90;
+border-radius: 5px;
+border: 1px solid #fff;
+}
+
+.body {
+background-color: lime;
+border-radius: 30%;
+}
+
+.head {
+background-color: rgb(4, 87, 4);
+border-radius: 30%;
+}
+
+.food {
+background-color: red;
+border-radius: 100%;
+}
+
+.score {
+color: white;
+font-size: 20px;
+margin-bottom: 10px;
+}
